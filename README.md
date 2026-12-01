@@ -84,3 +84,19 @@ brew untap vymalo/tap
 Installation checks are not proof of GUI launch or successful sign-in. Report app issues in [another-agentic-system](https://github.com/vymalo/another-agentic-system/issues), including your OS, architecture, and error message.
 
 Usage commands and platform caveats verified against the current tap recipes and the linked Homebrew, Apple, and AppImage documentation on 2026-10-12.
+
+<!-- aapctl:begin -->
+## aapctl
+
+`aapctl` is the command line of [another-agentic-platform](https://github.com/vymalo/another-agentic-platform): it judges agent documents
+offline (`validate`, `render`) and talks to the Platform API (`get`, `apply`, `delete`, `login`).
+
+```sh
+brew install --formula vymalo/tap/aapctl
+aapctl --version
+```
+
+macOS (Apple Silicon and Intel) and Linux (arm64 and x86_64) are provided; the Linux binaries are static. Windows is not
+distributed. Downloads come from [the platform's releases](https://github.com/vymalo/another-agentic-platform/releases) and are checked
+against the formula's SHA-256 values.
+<!-- aapctl:end -->
