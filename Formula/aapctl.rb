@@ -1,30 +1,30 @@
 class Aapctl < Formula
   desc "Command line of another-agentic-platform"
   homepage "https://github.com/vymalo/another-agentic-platform"
-  version "0.6.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.6.0/aapctl_0.6.0_darwin_arm64.tar.gz"
-      sha256 "3e49d3788aa3970a4df1956baf079c1d47aec3c0418f2b4819b6c05272dfe480"
+      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.12.0/aapctl_0.12.0_darwin_arm64.tar.gz"
+      sha256 "2c24e94ab7f914e764724ae8ce717022b3af5a7ce073111ed858d6f95577bdab"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.6.0/aapctl_0.6.0_darwin_x86_64.tar.gz"
-      sha256 "8d6a47383727995d44c4c365277dc52da40fd14dbbc99391a459b5ce42183bde"
+      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.12.0/aapctl_0.12.0_darwin_x86_64.tar.gz"
+      sha256 "000e3b5115b202f3b959a25963200acae2bb738f4740048060c147b1918e5cfa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.6.0/aapctl_0.6.0_linux_aarch64.tar.gz"
-      sha256 "e6b87b7ee770ce8423f8e11f7f4246d8007f2bc0c8a07eea82e150f981c7b256"
+      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.12.0/aapctl_0.12.0_linux_aarch64.tar.gz"
+      sha256 "3066f84426ea1ae6cf6cdb3cda429ecd221bbe6878db0781bbfea9bea16889c3"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.6.0/aapctl_0.6.0_linux_x86_64.tar.gz"
-      sha256 "4f8c4934bf4b09c818ecfbda5a9ec2514c32f289266187dfda6a85b8b6272c90"
+      url "https://github.com/vymalo/another-agentic-platform/releases/download/v0.12.0/aapctl_0.12.0_linux_x86_64.tar.gz"
+      sha256 "2ed4ae99b7ed317bd31c2debb655d60523f98e344b1eb3125811c1049fa54317"
     end
   end
 
