@@ -1,14 +1,14 @@
 cask "another-agentic" do
-  version "0.10.0"
+  version "0.40.0"
 
   on_arm do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.10.0/another-agentic_0.10.0_macos_arm64.dmg"
-    sha256 "be979511c06ded3d8dab8823f7986e7b90f2ff3924968ba6efa93d91a864d5f8"
+    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.40.0/another-agentic_0.40.0_macos_arm64.dmg"
+    sha256 "2080b37e7a4fe52a2467a9ab7bc38461b662e099018e405bf59923da3a405250"
   end
 
   on_intel do
-    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.10.0/another-agentic_0.10.0_macos_x64.dmg"
-    sha256 "f5f372b8ef4dc1a3ce09fa03c399ad48f6fa2d2613742491a2cf90369cace8f1"
+    url "https://github.com/vymalo/another-agentic-system/releases/download/v0.40.0/another-agentic_0.40.0_macos_x64.dmg"
+    sha256 "f5421ebb7c892495a92785306270915d72d1e09e4659b7ed516ffa4b02095566"
   end
 
   name "another-agentic"
