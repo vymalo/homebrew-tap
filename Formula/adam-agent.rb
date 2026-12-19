@@ -1,30 +1,30 @@
 class AdamAgent < Formula
   desc "Serve an agent folder over A2A: one binary, SQLite on a laptop"
   homepage "https://github.com/vymalo/another-adam-rs"
-  version "0.11.0"
+  version "0.40.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.11.0/adam-agent_0.11.0_darwin_arm64.tar.gz"
-      sha256 "5b9ade83d46854eef2b30229e794b44784bad676c21acef39a8f410991bccf67"
+      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.40.0/adam-agent_0.40.0_darwin_arm64.tar.gz"
+      sha256 "f1da905b326e3e2b65eeb9052fbc948d1eefd290289a1e5749d55b19ae4f19a2"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.11.0/adam-agent_0.11.0_darwin_amd64.tar.gz"
-      sha256 "72cd077b51f5abfc1e78b8705d1149c5cad62cb4d1de8aac5e856f3e2ca5f211"
+      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.40.0/adam-agent_0.40.0_darwin_amd64.tar.gz"
+      sha256 "6b285fa1c032c850d44375345f16e92980ed0dc8fd67c4479c52f9f7738ca3b8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.11.0/adam-agent_0.11.0_linux_arm64.tar.gz"
-      sha256 "2c92ab548a8c4ee7e7a10d9e76909fa7593b9b6059ef23c254a2f0fe30f1be9a"
+      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.40.0/adam-agent_0.40.0_linux_arm64.tar.gz"
+      sha256 "3751d1c45795776ef179a0765ace62225374a45969690c8d5777469307bf624c"
     end
 
     on_intel do
-      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.11.0/adam-agent_0.11.0_linux_amd64.tar.gz"
-      sha256 "8be19a11deb4867b70a3b2fd56be61ee7f970bdfe7a29570bec430fe76150af8"
+      url "https://github.com/vymalo/another-adam-rs/releases/download/v0.40.0/adam-agent_0.40.0_linux_amd64.tar.gz"
+      sha256 "849dab04835a3b1e3f6064d5c2cbf8502f341869880158c8d95e6c09d9414e8b"
     end
   end
 
